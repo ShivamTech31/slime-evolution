@@ -1,0 +1,393 @@
+@import '@fontsource/cinzel/latin-600.css';
+:root {
+  --gold: #e4c28b;
+  --pale: #d6e5ef;
+  --display: 'Cinzel', 'Noto Sans Devanagari Variable', serif;
+  --ink: #0b1823;
+  background: #02080e;
+  font-weight: 650;
+}
+svg {
+  stroke-width: 1.7;
+}
+.valley {
+  background:
+    linear-gradient(90deg, #01070f88, transparent 62%),
+    url('/storm.webp') center/cover no-repeat;
+}
+#home main {
+  left: 27%;
+  top: 49%;
+  font-size: min(1vw, 1.78vh);
+  width: 45em;
+}
+.wordmark {
+  font:
+    600 10.4em/0.94 Cinzel,
+    serif;
+  letter-spacing: 0.025em;
+  text-align: center;
+  text-transform: uppercase;
+  color: #ecf6ff;
+  background: linear-gradient(170deg, #a3bfda 2%, #fff 35%, #c8e7f4 55%, #799aae 99%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 12px #062f57);
+}
+.wordmark span {
+  display: block;
+  font-size: 0.5em;
+  letter-spacing: 0.105em;
+  margin-left: 0.12em;
+  line-height: 1.19;
+}
+.subtitle {
+  margin: 1.25em 0 0;
+  font-size: 1.13em;
+  letter-spacing: 0.36em;
+  color: var(--gold);
+  font-weight: 600;
+  gap: 1.4em;
+}
+.subtitle:before,
+#start:after {
+  display: none;
+}
+.subtitle i {
+  width: 4.6em;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold));
+}
+.subtitle i:after {
+  background: var(--gold);
+}
+.gold,
+#start {
+  font-weight: 600;
+  text-shadow: none;
+  border-radius: 3px;
+  color: #151511;
+  background: linear-gradient(115deg, #bd9457, #ffebbf 50%, #d5ae72);
+  box-shadow:
+    0 0 0 3px #0a121ee0,
+    0 0 0 4px #e4c28b87,
+    0 4px 30px #090f1c99;
+  border: 1px solid #fff0ce;
+}
+#start {
+  margin-top: 3.4em;
+  font: 600 1.63em var(--display);
+  letter-spacing: 0.075em;
+  width: 16.4em;
+  padding: 0.84em 0.7em;
+}
+#start svg {
+  color: #292316;
+  fill: currentColor;
+  width: 0.86em;
+}
+#home nav {
+  margin-top: 2.1em;
+  display: flex;
+  width: 27em;
+  gap: 1.5em;
+  justify-content: space-between;
+}
+#classic,
+#guide {
+  position: static;
+  flex: 1;
+  border: none;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  font-size: 1.25em;
+  letter-spacing: 0.045em;
+  color: #e5edf3;
+  font-weight: 700;
+  min-height: 2.3em;
+}
+#home nav svg {
+  color: var(--gold);
+}
+#home nav button:hover {
+  color: var(--gold);
+}
+#home nav:before {
+  content: '';
+  width: 1px;
+  background: #dbb8796e;
+  height: 1.5em;
+  align-self: center;
+  order: 1;
+}
+#guide {
+  order: 2;
+}
+footer {
+  font-weight: 600;
+  color: #a9c0d1;
+}
+.circle,
+#map,
+#stick,
+#thumb,
+#hud .action {
+  background: radial-gradient(ellipse at 50% 110%, #224260ef, #050f19e0 78%);
+  border: 1px solid #acbfcba3;
+  box-shadow:
+    inset 0 0 0 3px #07111eaa,
+    inset 0 0 0 4px #aeccde35,
+    0 4px 13px #0006;
+  color: #e1ebf2;
+}
+#stick {
+  background: #09131e70;
+}
+#thumb {
+  background: #617c8faa;
+}
+#hud #attack {
+  background: linear-gradient(145deg, #604424ed, #241f19ef 65%);
+  border-color: var(--gold);
+  color: #ffdfaa;
+  box-shadow:
+    inset 0 0 0 4px #211605,
+    inset 0 0 0 5px #d7b16c8a,
+    0 0 22px #0005;
+}
+#hud #take.ready {
+  border: 1px solid #9ef6ff;
+  box-shadow:
+    inset 0 0 18px #039ffd,
+    0 0 0 3px #123344,
+    0 0 0 4px #87ecff,
+    0 0 24px #3ec3ff9c;
+  color: #ddfbff;
+}
+#hud #attack svg {
+  width: 2.5em;
+  height: 2.5em;
+}
+#stats,
+#quest {
+  background: linear-gradient(90deg, #040e18ed, #071725c9 75%, transparent);
+}
+#stats strong,
+#land span {
+  font-weight: 600;
+}
+#stats strong {
+  font-size: 0.98em;
+}
+#portrait .avatar {
+  width: 4.2em;
+  height: 4.2em;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: url('/storm.webp') 92% 89% / 530% auto;
+  box-shadow: 0 0 0 3px #12212c;
+}
+#portrait b {
+  background: #0e151c;
+  border: 1px solid #cbad7d;
+  color: #ffdfa1;
+}
+#hp {
+  background: linear-gradient(90deg, #903831, #e36c5a);
+}
+#mp {
+  background: linear-gradient(90deg, #2667ac, #66c9ff);
+}
+.bar,
+.bar i {
+  border-radius: 2px;
+}
+#panel {
+  background: linear-gradient(125deg, #132737fa, #07111dfc 72%);
+  border: 1px solid #b79d70;
+  border-radius: 6px;
+  box-shadow:
+    0 12px 80px #0009,
+    inset 0 0 0 4px #06131d,
+    inset 0 0 0 5px #bedfff29;
+}
+#panel header {
+  background: linear-gradient(115deg, #23374555, transparent);
+}
+#panel h1 {
+  font-weight: 600;
+  font-size: 1.53em;
+  color: #f4dcaf;
+}
+#panel .tile,
+#panel .row,
+#panel .mini,
+.tabs button {
+  background: #08131c88;
+  border: 1px solid #859aa34f;
+  border-radius: 4px;
+}
+#panel .mini,
+.tabs button {
+  background: #1b3546;
+  color: #ecf8ff;
+}
+#panel .chosen,
+.tabs button.chosen {
+  background: #50422a;
+  color: #ffe8be;
+  border-color: #d8b779;
+}
+#panel .narrative {
+  font-size: 1.1em;
+  line-height: 1.85;
+  color: #e4ecf2;
+}
+#panel .actions {
+  flex-wrap: wrap;
+}
+#panel details {
+  margin-top: 0.8em;
+}
+#panel summary {
+  padding: 0.8em;
+  background: #25415166;
+  cursor: pointer;
+  color: #f3dbb0;
+}
+#panel summary small {
+  float: right;
+}
+.runes {
+  display: flex;
+  justify-content: center;
+  gap: 0.84em;
+  font-size: 1.7em;
+  margin: 0.8em 0;
+}
+.runes i {
+  border: 1px solid #849cb155;
+  padding: 0.32em;
+}
+.runes .lit {
+  color: #62fccc;
+  background: #124543;
+}
+#toast {
+  border: 1px solid #708e9e;
+  border-radius: 3px;
+  background: #04121aeb;
+  color: #e0f4ff;
+}
+#toast:before {
+  display: none;
+}
+@media (max-width: 1000px) and (orientation: landscape) {
+  #home main {
+    font-size: min(1.1vw, 2.1vh);
+  }
+  #home nav {
+    width: 32em;
+  }
+  #classic,
+  #guide {
+    font-size: 1.5em;
+  }
+  #start {
+    font-size: 1.92em;
+  }
+}
+@media (orientation: portrait) {
+  .valley {
+    background-position: 84% center;
+    background-size: auto 100%;
+  }
+  .valley:after {
+    background: linear-gradient(#020912ee 5%, transparent 39%, #01060c14 57%, #030915ed 84%);
+  }
+  #home main {
+    font-size: min(2vw, 1.1vh);
+    top: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  #start {
+    position: fixed;
+    top: 61vh;
+    font-size: min(4vw, 2.5vh);
+    margin: 0;
+  }
+  #home nav {
+    position: absolute;
+    top: 69vh;
+    margin: 0;
+    width: 75vw;
+  }
+  #classic,
+  #guide {
+    font-size: 1.8em;
+  }
+  #quest {
+    max-width: 64vw;
+  }
+  #stats strong {
+    font-size: 0.9em;
+  }
+}
+body:has(#overlay.cinematic) #hud > *,
+body:has(#overlay.cinematic) #labels > * {
+  visibility: hidden;
+}
+#overlay.cinematic {
+  background: linear-gradient(#02060d99 0%, transparent 14%, transparent 46%, #010711b8 100%);
+  backdrop-filter: none;
+  align-items: end;
+  padding: 0 1vw 2vh;
+}
+#overlay.cinematic #panel {
+  width: min(790px, 96vw);
+  max-height: 46vh;
+  background: linear-gradient(115deg, #07111dea, #07131df0);
+  border-color: #aa936d88;
+  box-shadow: 0 0 32px #0005;
+}
+#overlay.cinematic header {
+  padding: 0.38em 1.2em;
+}
+#overlay.cinematic article {
+  padding: 0.55em 1.2em 0.85em;
+}
+#overlay.cinematic h1 {
+  font-size: 1.25em;
+}
+#overlay.cinematic h2 {
+  margin: 0;
+}
+#overlay.cinematic .narrative {
+  margin: 0.4em 0;
+  font-size: 1em;
+  line-height: 1.5;
+}
+#overlay.cinematic .actions {
+  margin: 0.42em 0 0;
+}
+#overlay.cinematic .gold {
+  font-size: 0.98em;
+}
+@media (max-height: 500px) {
+  #overlay.cinematic #panel {
+    font-size: 12px;
+    max-height: 51vh;
+  }
+  #overlay.cinematic .tile {
+    display: none;
+  }
+  #overlay.cinematic .actions {
+    margin: 0.4em auto;
+  }
+  #overlay.cinematic h2 {
+    display: none;
+  }
+}

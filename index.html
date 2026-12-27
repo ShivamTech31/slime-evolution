@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <meta name="theme-color" content="#102b50" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Slime Evolution · Rise of the Supreme</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="./src/cinematic.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="labels"></div>
+    <div id="hud" hidden></div>
+    <section id="home">
+      <div class="valley"></div>
+      <div id="motes"></div>
+      <div id="tools"></div>
+      <main>
+        <div class="wordmark">Slime<span>Evolution</span></div>
+        <div class="subtitle"><i></i>Rise of the Supreme<i></i></div>
+        <button id="start" class="gold" data-do="start">Start Adventure</button>
+        <nav><button id="classic" data-do="classic"></button><button id="guide" data-do="help"></button></nav>
+      </main>
+      <footer><span>v0.3.0</span><span id="offline"></span></footer>
+    </section>
+    <div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

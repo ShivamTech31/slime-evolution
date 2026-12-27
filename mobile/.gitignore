@@ -1,0 +1,9 @@
+build/
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+xcuserdata/
+*.xcuserstate
+ios/SlimeEvolution/game/
+ios/SlimeEvolution/Assets.xcassets/AppIcon.appiconset/AppIcon.png
